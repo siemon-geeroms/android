@@ -56,6 +56,10 @@ internal val currentChangelog = Changelog(
             contentRes = commonR.string.changelog_entry_wear_todo_list_tile,
             platforms = setOf(ChangelogPlatform.WEAR),
         ),
+        ChangelogEntry(
+            contentRes = commonR.string.changelog_entry_wear_todo_lists_app,
+            platforms = setOf(ChangelogPlatform.WEAR),
+        ),
     ),
     improved = listOf(
         ChangelogEntry(
